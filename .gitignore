@@ -3,6 +3,7 @@ prompts/
 prompts/**
 *.prompt.md
 prompt*.md
+*prompt*.md
 
 # Environment Variables & Secrets
 .env
@@ -68,6 +69,14 @@ blob-report/
 playwright/.cache/
 .vitest/
 
+# Spikes Generated Test Artifacts & Outputs
+spikes/**/*.docx
+spikes/**/*.pdf
+spikes/**/*.png
+spikes/**/*-output.json
+spikes/**/*-results.json
+spikes/**/docx-validation.json
+
 # Cache & Temporary Files
 .cache/
 .parcel-cache/
@@ -87,15 +96,15 @@ temp/
 # Test / Download Output Artifacts (keep samples/ directory intact)
 downloads/
 *.download
-paper*.docx
+*.docx
 !samples/paper.docx
-!spikes/docx/bilingual-sample.docx
 
 # IDE & Editor Settings
 .vscode/*
 !.vscode/extensions.json
 !.vscode/settings.json
 .idea/
+.history/
 *.suo
 *.ntvs*
 *.njsproj
@@ -111,3 +120,7 @@ $RECYCLE.BIN/
 # AI Assistant & Tool Internal Workspace Directories
 .gemini/
 .antigravity/
+.cursor/
+.windsurf/
+.claude/
+.agent/

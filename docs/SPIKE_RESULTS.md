@@ -94,7 +94,7 @@ npm run spike:importer
 ======================================================
    PAPERSTUDIO IMPORTER SPIKE (JSZip + fast-xml-parser)
 ======================================================
-Reading: D:\sagar\paperstudio\samples\paper.docx
+Reading: samples/paper.docx
 
 --- SUMMARY OF PARSED CONTENT ---
 Total blocks:        142
@@ -170,7 +170,7 @@ npm run spike:docx
 ======================================================
    PAPERSTUDIO DOCX EXPORT SPIKE (docx package)
 ======================================================
-DOCX Generated: D:\sagar\paperstudio\spikes\docx\bilingual-sample.docx
+DOCX Generated: spikes/docx/bilingual-sample.docx
 File size:     13287 bytes
 
 --- XML VALIDATION OF GENERATED DOCX ---
@@ -183,9 +183,9 @@ Hindi Font Slots (w:cs, w:hint):   ✅ PASS
 Hindi Unicode Text Intact:         ✅ PASS
 
 --- LIBREOFFICE HEADLESS VERIFICATION ---
-Command attempted: soffice --headless --convert-to pdf "D:\sagar\paperstudio\spikes\docx\bilingual-sample.docx" --outdir "D:\sagar\paperstudio\spikes\docx"
+Command attempted: soffice --headless --convert-to pdf "spikes/docx/bilingual-sample.docx" --outdir "spikes/docx"
 Status: ⚠️  LibreOffice command failed or not installed:
-   Command failed: soffice --headless --convert-to pdf "D:\sagar\paperstudio\spikes\docx\bilingual-sample.docx" --outdir "D:\sagar\paperstudio\spikes\docx"
+   Command failed: soffice --headless --convert-to pdf "spikes/docx/bilingual-sample.docx" --outdir "spikes/docx"
    (Note: Per RULES.md, we document this limitation honestly; docx XML is verified directly).
 ```
 
